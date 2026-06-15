@@ -4,3 +4,6 @@ git commit -m "namaz tracker"
 git branch -M main
 git remote add origin https://github.com/MoiPahan/namaz-tracker.git
 git push -u origin main
+git add railway.json
+git commit -m "add railway config"
+git push
